@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mammography Abstract Generator"
+  short_description: "Draft or rewrite mammography AI abstracts for MedIA, IEEE TMI, and AIM"
+  default_prompt: "Rewrite my mammography abstract for AIM (or MedIA / IEEE TMI) using the 5-move structure and include the journal suitability self-check checklist."
